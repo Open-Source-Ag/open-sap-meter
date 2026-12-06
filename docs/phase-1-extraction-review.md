@@ -6,9 +6,9 @@
 
 ## Why we start with extraction
 
-Every sap reading depends on how the sap came out of the plant. If two growers squeeze the same leaf with different tools, they can get different numbers. Before we design a meter, we want to know which simple, low-cost extraction method gives repeatable readings that come close to a lab result.
+Every sap reading depends on how the sap came out of the plant. If two growers squeeze leaves from the same plant with different tools, they can get different numbers. If one grower squeezes tomato plants a few feet apart, they can get different numbers. Before we design a meter, we want to know which simple, low-cost extraction method gives repeatable readings that come close to a lab result. We test different brands of the same tool type and multiple tool types.
 
-Reviewing the tools growers and researchers already use shortens our hardware development. We build only where existing options fall short.
+Reviewing the tools growers and researchers already use shortens our hardware development. We build where existing options fall short.
 
 ## Our approach: retest what published research tried
 
@@ -40,8 +40,6 @@ Crops grown at our test sites, including vineyards and orchards, will be added t
 
 All methods use the same chopped, mixed petiole sample, divided evenly, so the only difference is the tool.
 
-We will test several brands and versions of each tool type, since presses and rollers vary in size, material, and pressure.
-
 1. **Stainless-steel garlic press.** The extension standard and our baseline. Rauf et al. found tissue crushing the most affordable and field-feasible of the five methods they tested, though its agreement with lab analysis depended on the crop ([Rauf et al., 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13470092/)).
 2. **Lemon or citrus press.** Named in UF guidance. Expect less sap per gram.
 3. **Plastic bag and roller or mallet.** From the WSU tomato guide. The lowest-cost option, with nothing to buy beyond a bag.
@@ -49,9 +47,11 @@ We will test several brands and versions of each tool type, since presses and ro
 5. **Freeze, thaw, then garlic press.** Tests whether a home freezer gives more sap or more consistent readings, and whether the extra step is practical on a farm.
 6. **Small bottle-jack or screw press.** A low-cost version of the research hydraulic press, and the most likely starting point for an open press design, with set pressure and sample position.
 
+As a long term side note: We target growers challenged by weather conditions and controlling cost. We consider these "edge use case" contexts as exploration toward grower needs in Africa, Southeast Asia, and other climate-change locations.
+
 ## Methods we are not testing in Phase 1
 
-Ether, potassium chloride, and ammonium acetate extractions, and grinding in liquid nitrogen, need reagents, fume hoods, or lab equipment. They are not practical on a farm ([Rauf et al., 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13470092/)).
+Ether, potassium chloride, and ammonium acetate extractions, and grinding in liquid nitrogen, need reagents, fume hoods, or lab equipment. They are not practical for small and mid-size growers ([Rauf et al., 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13470092/)).
 
 ## How we read the sap
 
@@ -101,9 +101,7 @@ Lab results are the reference every method is judged against. The lab sample mus
 - A clear starting specification for the Open Sap Meter press
 - All data, photos, and notes published in this repository
 
-## Open questions
+## Starting setup
 
-- Which tomato varieties and planting dates at each site?
-- Which lab will serve as the fresh sap reference?
-- Which meters and presses are already on hand?
-- What crop is in the field now for a winter practice run?
+- We begin with one slicer and one paste tomato variety.
+- We are set up with one San Luis Obispo, CA and one Turlock, CA commercial lab.

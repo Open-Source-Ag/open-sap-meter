@@ -6,7 +6,8 @@ Copy this section for each test session. One session covers one sample split acr
 
 - **Sample ID:**
 - **Date and time:**
-- **Site:**
+- **Site name:**
+- **DD and geotag on image:**
 - **Air temperature:**
 - **Crop and variety:**
 - **Growth stage:**
