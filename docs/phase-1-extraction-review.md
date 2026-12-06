@@ -28,7 +28,7 @@ All methods use the same chopped, mixed petiole sample, divided evenly, so the o
 
 We will test several brands and versions of each tool type, since presses and rollers vary in size, material, and pressure.
 
-1. **Stainless-steel garlic press.** The extension standard and our baseline.
+1. **Stainless-steel garlic press.** The extension standard and our baseline. Rauf et al. found tissue crushing the most affordable and field-feasible of the five methods they tested, though its agreement with lab analysis depended on the crop ([Rauf et al., 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13470092/)).
 2. **Lemon or citrus press.** Named in UF guidance. Expect less sap per gram.
 3. **Plastic bag and roller or mallet.** From the WSU tomato guide. The lowest-cost option, with nothing to buy beyond a bag.
 4. **Roll method.** Roll a dowel or pen barrel along the petiole directly onto the meter or strip. Produces the cleanest sap with the fewest tools.
