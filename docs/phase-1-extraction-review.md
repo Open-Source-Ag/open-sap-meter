@@ -10,6 +10,20 @@ Every sap reading depends on how the sap came out of the plant. If two growers s
 
 Reviewing the tools growers and researchers already use shortens our hardware development. We build only where existing options fall short.
 
+## Our approach: retest what published research tried
+
+We retest the extraction methods that published research has already tried, under field conditions, before we design anything new. Our results then build on that work, and when someone asks whether we tried a method they read about, the answer is in our test log.
+
+## Tomatoes first, then more crops
+
+Tomato is the first crop because it is the focus of our grow-to-donate farm and our partner growers. As we narrow down reliable methods for tomato, the same tools, protocol, and test log extend to other high-value crops. Crops already studied in the research we cite include:
+
+- **Cucumber and lettuce** ([Rauf et al., 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13470092/))
+- **Broccoli** ([Santa Cruz et al., 2025](https://www.mdpi.com/2073-4395/15/11/2572))
+- **Potato** ([Rosen et al., 1996](https://journals.ashs.org/downloadpdf/view/journals/hortsci/31/7/article-p1173.pdf))
+
+Crops grown at our test sites, including vineyards and orchards, will be added to this list as each site joins.
+
 ## What published research tells us
 
 1. **There is no standard extraction method.** A 2026 study comparing five extraction methods in tomato, cucumber, and lettuce states that "there is no standardized protocol for sap extraction methods across crops and individual nutrients" ([Rauf et al., Scientific Reports, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13470092/)). A 2021 review reached the same conclusion about sample collection, tissue type, pressing equipment, and extraction ([Horticulturae review, 2021](https://pdfs.semanticscholar.org/c2da/9284b5a9e68c13c6c74984b615bceb64a016.pdf)).
