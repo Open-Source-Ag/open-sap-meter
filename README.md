@@ -8,7 +8,7 @@ We start narrow: tomatoes and nitrogen.
 
 ## Why sap analysis
 
-A soil test describes the field. Sap analysis describes the plant. A few drops of sap pressed from leaves or petioles show which nutrients the plant is actually using, which matters when one group of plants struggles while the rest of the row does fine.
+A soil test describes the field. Sap analysis describes the plant. A few drops of sap pressed from leaves or petioles show which nutrients the plant is using, which matters when one group of plants struggles while the rest of the row does fine.
 
 Today, sap analysis means sending samples to a commercial lab. Each test costs about $45 to $50. Testing several times across about 10 locations on a farm can reach $2,500, so most small growers go without and guess.
 
@@ -55,7 +55,7 @@ Two tools that give repeatable readings close to the lab result, described in a 
 
 The imaging path uses a low-cost camera with optical filters, or a phone imaging workflow, targeting the few wavelength bands most linked to leaf nitrogen. Band selection starts from Leaf Monitor and published literature bands.
 
-Lab tissue nitrogen is the primary reference. Sap nitrate or handheld leaf-meter readings support validation and help explain confounds such as water stress, disease, and variety. Early work uses small cameras and Raspberry Pi in the field, with drone imaging later.
+Lab tissue nitrogen is the primary reference. Sap nitrate or handheld leaf-meter readings support validation and explain confounds such as water stress, disease, and variety. Early work uses small cameras and Raspberry Pi in the field, with drone imaging later.
 
 ## What comes next
 
