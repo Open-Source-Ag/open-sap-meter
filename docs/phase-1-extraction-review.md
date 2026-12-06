@@ -26,6 +26,8 @@ Reviewing the tools growers and researchers already use shortens our hardware de
 
 All methods use the same chopped, mixed petiole sample, divided evenly, so the only difference is the tool.
 
+We will test several brands and versions of each tool type, since presses and rollers vary in size, material, and pressure.
+
 1. **Stainless-steel garlic press.** The extension standard and our baseline.
 2. **Lemon or citrus press.** Named in UF guidance. Expect less sap per gram.
 3. **Plastic bag and roller or mallet.** From the WSU tomato guide. The lowest-cost option, with nothing to buy beyond a bag.

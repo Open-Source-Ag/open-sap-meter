@@ -15,6 +15,19 @@ Learn whether an affordable camera or phone can estimate leaf nitrogen well enou
 - **Name files by sample ID**, so images, readings, and lab results link without extra work.
 - **Store everything locally first**, on the phone and a farm laptop, then publish to this repository.
 
+## Ground truth
+
+- **Lab tissue nitrogen is the primary reference.**
+- **Same leaf, every time:** each photographed leaf is the leaf sampled for sap and, on a subset, sent to the commercial lab.
+- **One sample ID** links every photo, sap reading, and lab result.
+- **Sap nitrate and handheld leaf-meter readings** support validation and flag confounds such as water stress, disease, variety, and time of day.
+
+## Hardware testing
+
+- **Cameras, Raspberry Pi, and Arduino boards**, compared for resolution and cost
+- **Cases for weather protection** in the field
+- **Battery and storage requirements**
+
 ## Phase 2: analysis
 
 - Compare simple color measures from the images with sap nitrate and lab results.
