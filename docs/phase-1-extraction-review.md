@@ -74,7 +74,7 @@ Lab results are the reference every method is judged against. The lab sample mus
 - Ease of cleaning, tool cost, and any problems
 - Photos of the leaf, the setup, and the sap
 
-**Sites:** our farm in San Miguel on the Central Coast and Turlock in the Central Valley, giving two different growing conditions.
+**Sites:** seven test sites, including our farm in San Miguel on the Central Coast and Turlock in the Central Valley, covering different growing conditions.
 
 ## What done looks like
 

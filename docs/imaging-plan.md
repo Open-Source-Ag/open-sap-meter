@@ -24,5 +24,5 @@ Learn whether an affordable camera or phone can estimate leaf nitrogen well enou
 
 ## What done looks like for Phase 1
 
-- At least one season of matched photos, sap readings, and lab results from two sites
+- At least one season of matched photos, sap readings, and lab results from at least two of our seven test sites
 - A one-page photo setup guide any grower can follow

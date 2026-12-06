@@ -6,7 +6,7 @@ Copy this section for each test session. One session covers one sample split acr
 
 - **Sample ID:**
 - **Date and time:**
-- **Site:** San Miguel / Turlock
+- **Site:**
 - **Air temperature:**
 - **Crop and variety:**
 - **Growth stage:**
