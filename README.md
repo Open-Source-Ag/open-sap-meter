@@ -59,7 +59,7 @@ Lab tissue nitrogen is the primary reference. Sap nitrate or handheld leaf-meter
 
 ## What comes next
 
-- **Phase 2:** onsite nitrogen readings compared with commercial lab results during tomato season, on our farm and partner farms
+- **Phase 2:** onsite nitrogen readings compared with commercial lab results during tomato season, on our farm and with partner growers
 - **Imaging comparison** against the same lab results
 - **Version two** of the extraction kit and imaging setup, built during the dormant season
 - **Bilingual build guides** and a parts list a non-specialist can follow
@@ -71,7 +71,8 @@ Lab tissue nitrogen is the primary reference. Sap nitrate or handheld leaf-meter
 - **Open by design:** designs, code, protocols, and results are published here.
 - **At cost:** kits and build guides are offered through a nonprofit public-good pathway, with no profit motive.
 - **Growers own their data:** readings stay on the grower's device or laptop, in open formats the grower controls.
-- **Tested on working farms:** every tool is tested on the Central Coast and in the Central Valley of California, two different growing environments.
+- **Tested with working growers:** every tool is tested at our seven test sites on the Central Coast and in the Central Valley of California, with at least six more planned in other U.S. states and outside the United States.
+- **Test sites on a map:** we use Google Earth Pro to show where test sites are, at the level of detail each grower approves.
 - **Bilingual:** materials are published in English and Mexican Spanish.
 
 ## Get involved
