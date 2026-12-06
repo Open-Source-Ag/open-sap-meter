@@ -92,7 +92,7 @@ Lab results are the reference every method is judged against. The lab sample mus
 
 **Sites:** seven test sites, including our farm in San Miguel on the Central Coast and Turlock in the Central Valley, covering different growing conditions. At least six more are planned: three in other U.S. states and three outside the United States.
 
-**Site map:** we will use Google Earth Pro to show test site locations visually, at the level of detail each grower approves. Each site's crops, conditions, and results link to its location.
+**Site map:** we will use Google Earth Pro to show test site locations visually, at the level of detail each grower approves.
 
 ## What done looks like
 
